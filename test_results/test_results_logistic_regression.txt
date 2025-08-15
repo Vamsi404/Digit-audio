@@ -1,0 +1,20 @@
+COMPREHENSIVE TEST RESULTS
+==================================================
+
+Model: logistic_regression
+Test Directory: data/test
+Overall Accuracy: 0.9798
+Total Files: 297
+
+PER-DIGIT RESULTS:
+------------------------------
+Digit 0: Acc=1.0000, Prec=1.0000, Rec=1.0000, F1=1.0000, Support=30
+Digit 1: Acc=0.9667, Prec=0.9667, Rec=0.9667, F1=0.9667, Support=30
+Digit 2: Acc=1.0000, Prec=0.9677, Rec=1.0000, F1=0.9836, Support=30
+Digit 3: Acc=0.9667, Prec=1.0000, Rec=0.9667, F1=0.9831, Support=30
+Digit 4: Acc=0.9667, Prec=1.0000, Rec=0.9667, F1=0.9831, Support=30
+Digit 5: Acc=1.0000, Prec=0.9677, Rec=1.0000, F1=0.9836, Support=30
+Digit 6: Acc=0.9630, Prec=1.0000, Rec=0.9630, F1=0.9811, Support=27
+Digit 7: Acc=1.0000, Prec=0.9677, Rec=1.0000, F1=0.9836, Support=30
+Digit 8: Acc=1.0000, Prec=0.9677, Rec=1.0000, F1=0.9836, Support=30
+Digit 9: Acc=0.9333, Prec=0.9655, Rec=0.9333, F1=0.9492, Support=30
